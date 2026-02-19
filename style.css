@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+
+body{
+     display: flex;
+      background-color: #f1f1f1;
+}
+
+.section{
+    height: 100vh;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+}
+
+
+.leftheading{
+    text-align: start;
+    color: blue;
+    font-weight: 600;
+    font-size: 2rem;
+    text-decoration: underline;
+
+}
+
+.maincontainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 2rem;
+
+}
+.rightcontainer{
+    background-color: rgb(171, 247, 221);
+    padding:2rem 4rem;
+    border-radius: 10px;
+    display: flex;
+    height: 400px;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+.leftcontainer{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    width: 700px;
+    gap: .5rem;
+
+  
+}
+
+.detailscontainer{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+}
+
+.emailcontainer{
+    padding: .5rem 1rem;
+    border-radius: 5px;
+}
+.passwordcontainer{
+    padding: .5rem 1rem;
+    border-radius: 5px;
+}
+
+.loginfooter{
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    font-size: 10px;
+}
+.rememberme{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: .2rem;
+}
+.btn{
+    width: 100%;
+    display: flex;
+    align-items: self-start;
+
+}
+.loginbtn{
+    background-color: blue;
+    padding: .5rem 2rem;
+    border-radius: 5px;
+    width: 100%;
+    color: white;
+    text-align: center;
+    font-size: medium;
+    font-weight: 500;
+    border: 1px solid #000;
+
+}
+
+.loginbtn:hover{
+    background-color:blue;
+    opacity: 70%;
+}
+
+.media{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+.facebookicon,.googleicon,.twittericon{
+  padding: .5rem;
+  background-color: aliceblue;
+  border-radius: 10px;
+
+
+}
+
+
+
+
